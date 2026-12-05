@@ -76,7 +76,7 @@ services:
       - "127.0.0.1:18081:8080"
 
   gcs:
-    image: fsouza/fake-gcs-server:1.55.1
+    image: fsouza/fake-gcs-server:1.56.1
     command: ["-scheme", "http", "-port", "4443", "-backend", "memory"]
     ports:
       - "127.0.0.1:14443:4443"
