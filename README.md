@@ -29,7 +29,7 @@ Every repository type supported by Stowmark works: local paths, SSH/SFTP, S3, SM
 ## Requirements
 
 - Linux
-- Go 1.27.4 or newer when building from source
+- Go 1.27.5 or newer when building from source
 - A terminal with color support
 
 ## Installation
