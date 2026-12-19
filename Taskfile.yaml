@@ -1,7 +1,7 @@
 version: '3'
 
 vars:
-  GOLANGCI_LINT_VERSION: 'v2.15.0'
+  GOLANGCI_LINT_VERSION: 'v2.16.0'
   SANDBOX_DIR: '{{.ROOT_DIR}}/sandbox'
   COMPOSE_FILE: docker/compose.yaml
   LOCAL_ENV_DIR: docker/.local
