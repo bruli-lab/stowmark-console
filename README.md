@@ -335,6 +335,10 @@ goreleaser release --snapshot --clean
 
 - [Stowmark](https://github.com/bruli-lab/stowmark) — immutable snapshot backup engine used by this console.
 
+## Author
+
+Created and maintained by [bruli](https://me.bru-li.me).
+
 ## License
 
 Licensed under the [Apache License 2.0](LICENSE).
